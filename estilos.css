@@ -1,0 +1,537 @@
+/* ========================= */
+/*        ESTILO GENERAL     */
+/* ========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron', sans-serif;
+}
+
+body{
+
+background-image:url("IMAGENES/Fondo.avif");
+
+background-size:cover;
+
+background-position:center;
+
+background-repeat:no-repeat;
+
+background-attachment:fixed;
+
+min-height:100vh;
+
+overflow-x:hidden;
+
+}
+
+/* ========================= */
+/*           HEADER          */
+/* ========================= */
+
+.header{
+
+width:100%;
+
+min-height:170px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+position:relative;
+
+background:rgba(0,0,0,0.45);
+
+backdrop-filter:blur(12px);
+
+border-bottom:1px solid rgba(255,255,255,0.1);
+
+}
+
+/* ========================= */
+/*            LOGO           */
+/* ========================= */
+
+.logo-cobach{
+
+width:180px;
+
+position:absolute;
+
+left:20px;
+
+transition:0.4s;
+
+}
+
+.logo-cobach:hover{
+
+transform:scale(1.05);
+
+}
+
+/* ========================= */
+/*           TITULO          */
+/* ========================= */
+
+.titulo{
+
+text-align:center;
+
+color:white;
+
+}
+
+.titulo h1{
+
+font-size:38px;
+
+letter-spacing:2px;
+
+}
+
+/* ========================= */
+/*        CONTENEDOR         */
+/* ========================= */
+
+.contenedor{
+
+width:100%;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+gap:28px;
+
+padding:50px 20px;
+
+}
+
+/* ========================= */
+/*            LINK           */
+/* ========================= */
+
+.link{
+
+width:100%;
+
+display:flex;
+
+justify-content:center;
+
+text-decoration:none;
+
+}
+
+/* ========================= */
+/*          TARJETA          */
+/* ========================= */
+
+.tarjeta{
+
+width:92%;
+
+max-width:820px;
+
+min-height:120px;
+
+display:flex;
+
+align-items:center;
+
+gap:22px;
+
+padding:25px 35px;
+
+position:relative;
+
+overflow:hidden;
+
+transition:0.4s;
+
+background:rgba(0,0,0,0.35);
+
+backdrop-filter:blur(10px);
+
+border:1px solid rgba(255,255,255,0.15);
+
+box-shadow:
+0 8px 20px rgba(0,0,0,0.25);
+
+color:white;
+
+flex-wrap:wrap;
+
+}
+
+/* ========================= */
+/*          FIGURA 1         */
+/* ========================= */
+
+.link:nth-child(1) .tarjeta{
+
+border-radius:
+0 90px
+0 90px;
+
+}
+
+/* ========================= */
+/*          FIGURA 2         */
+/* ========================= */
+
+.link:nth-child(2) .tarjeta{
+
+clip-path:polygon(
+0 0,
+100% 0,
+96% 100%,
+0 100%
+);
+
+}
+
+/* ========================= */
+/*          FIGURA 3         */
+/* ========================= */
+
+.link:nth-child(3) .tarjeta{
+
+transform:skew(-5deg);
+
+border-radius:35px;
+
+}
+
+/* ========================= */
+/*          FIGURA 4         */
+/* ========================= */
+
+.link:nth-child(4) .tarjeta{
+
+clip-path:polygon(
+10% 0,
+100% 0,
+92% 100%,
+0 100%
+);
+
+}
+
+/* ========================= */
+/*          FIGURA 5         */
+/* ========================= */
+
+.link:nth-child(5) .tarjeta{
+
+border-left:14px solid white;
+
+border-radius:
+0 50px
+50px 0;
+
+}
+
+/* ========================= */
+/*          FIGURA 6         */
+/* ========================= */
+
+.link:nth-child(6) .tarjeta{
+
+clip-path:polygon(
+0 0,
+95% 0,
+100% 50%,
+95% 100%,
+0 100%,
+5% 50%
+);
+
+}
+
+/* ========================= */
+/*          FIGURA 7         */
+/* ========================= */
+
+.link:nth-child(7) .tarjeta{
+
+transform:rotate(-1deg);
+
+border-radius:45px;
+
+}
+
+/* ========================= */
+/*          FIGURA 8         */
+/* ========================= */
+
+.link:nth-child(8) .tarjeta{
+
+clip-path:polygon(
+0 0,
+100% 0,
+88% 100%,
+12% 100%
+);
+
+}
+
+/* ========================= */
+/*          FIGURA 9         */
+/* ========================= */
+
+.link:nth-child(9) .tarjeta{
+
+border-radius:
+25px 90px
+25px 90px;
+
+}
+
+/* ========================= */
+/*         FIGURA 10         */
+/* ========================= */
+
+.link:nth-child(10) .tarjeta{
+
+transform:skew(4deg);
+
+clip-path:polygon(
+0 0,
+100% 0,
+95% 100%,
+5% 100%
+);
+
+}
+
+/* ========================= */
+/*           HOVER           */
+/* ========================= */
+
+.tarjeta:hover{
+
+transform:
+translateY(-8px)
+scale(1.03);
+
+background:rgba(255,255,255,0.12);
+
+box-shadow:
+0 10px 30px rgba(0,0,0,0.35);
+
+}
+
+/* ========================= */
+/*            LOGOS          */
+/* ========================= */
+
+.logo-materia{
+
+width:45px;
+
+height:45px;
+
+object-fit:cover;
+
+border-radius:12px;
+
+transition:0.4s;
+
+flex-shrink:0;
+
+}
+
+/* ========================= */
+/*        HOVER LOGOS        */
+/* ========================= */
+
+.tarjeta:hover .logo-materia{
+
+transform:
+scale(1.1)
+rotate(6deg);
+
+}
+
+/* ========================= */
+/*            TEXTO          */
+/* ========================= */
+
+.texto{
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+flex:1;
+
+min-width:0;
+
+word-break:break-word;
+
+}
+
+/* ========================= */
+/*         TITULO TXT        */
+/* ========================= */
+
+.texto h2{
+
+font-size:22px;
+
+line-height:1.2;
+
+margin-bottom:6px;
+
+}
+
+/* ========================= */
+/*        SUBTITULO TXT      */
+/* ========================= */
+
+.texto span{
+
+font-size:14px;
+
+color:#d1d5db;
+
+}
+
+/* ========================= */
+/*        RESPONSIVE         */
+/* ========================= */
+
+@media(max-width:850px){
+
+.logo-cobach{
+
+width:90px;
+
+left:10px;
+
+}
+
+.titulo h1{
+
+font-size:24px;
+
+}
+
+.tarjeta{
+
+padding:20px;
+
+min-height:110px;
+
+}
+
+.logo-materia{
+
+width:38px;
+
+height:38px;
+
+}
+
+.texto h2{
+
+font-size:18px;
+
+}
+
+}
+
+/* ========================= */
+/*         ANIMACION         */
+/* ========================= */
+
+@keyframes entrada{
+
+from{
+
+opacity:0;
+
+transform:translateY(25px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+/* ========================= */
+/*      BOTON VISION         */
+/* ========================= */
+
+.vision-btn{
+
+width:420px !important;
+
+min-height:90px;
+
+border-radius:25px !important;
+
+clip-path:none !important;
+
+transform:none !important;
+
+background:rgba(0,0,0,0.45) !important;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+/* ========================= */
+/*        PDF IMAGEN         */
+/* ========================= */
+
+.pdf-imagen{
+
+width:100%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+margin-top:20px;
+
+margin-bottom:50px;
+
+}
+
+.pdf-imagen img{
+
+width:75%;
+
+max-width:750px;
+
+border-radius:12px;
+
+box-shadow:
+0 8px 25px rgba(0,0,0,0.35);
+
+display:block;
+
+}
